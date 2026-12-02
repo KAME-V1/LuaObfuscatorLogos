@@ -1,3 +1,5 @@
-# hercules
+# Hercules
 
-Offset deobfuscator: [hercules](https://github.com/KAME-V1/OffsetAPI/blob/main/api.py)
+![Hercules logo](logo.webp)
+
+[hercules](https://github.com/KAME-V1/OffsetAPI/blob/main/api.py)

@@ -1,5 +1,5 @@
-# IronBrew 2
+# IronBrew
 
-![IronBrew 2 logo](logo.webp)
+![IronBrew logo](logo.webp)
 
 [ib2](https://github.com/KAME-V1/OffsetAPI/blob/main/api.py)

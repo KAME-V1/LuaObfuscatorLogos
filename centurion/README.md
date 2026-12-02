@@ -1,5 +1,3 @@
 # centurion
 
-Centurion v6 / v6.1 devirtualizer
-
-Deobfuscator tool: `centurion`
+Offset deobfuscator: [centurion](https://github.com/KAME-V1/OffsetAPI/blob/main/api.py)

@@ -1,5 +1,3 @@
 # jayfucator
 
-Jayfucator V1.2.1 transport decoder / VM lifter
-
-Deobfuscator tool: `jayfucator`
+Offset deobfuscator: [jayfucator](https://github.com/KAME-V1/OffsetAPI/blob/main/api.py)

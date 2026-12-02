@@ -1,5 +1,3 @@
 # ironveil
 
-IronVeil fragment assembler / decoder
-
-Deobfuscator tool: `ironveil`
+Offset deobfuscator: [ironveil](https://github.com/KAME-V1/OffsetAPI/blob/main/api.py)

@@ -1,9 +1,6 @@
 # LuaObfuscatorLogos
 
-Logos for every obfuscator supported by the Offset deobfuscators.
-
-Each folder is named after an obfuscator and contains a README describing
-which deobfuscator tool handles it.
+Logos for every obfuscator supported from Offset
 
 ## Obfuscators
 

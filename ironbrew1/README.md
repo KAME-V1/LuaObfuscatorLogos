@@ -1,5 +1,3 @@
 # ironbrew1
 
-IronBrew1 (Luau VM) devirtualizer
-
-Deobfuscator tool: `ib1`
+Offset deobfuscator: [ib1](https://github.com/KAME-V1/OffsetAPI/blob/main/api.py)

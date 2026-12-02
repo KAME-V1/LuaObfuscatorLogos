@@ -1,5 +1,3 @@
 # moonveil
 
-MoonVeil 1.4.5 / 2.x deobfuscator
-
-Deobfuscator tool: `moonveil`
+Offset deobfuscator: [moonveil](https://github.com/KAME-V1/OffsetAPI/blob/main/api.py)

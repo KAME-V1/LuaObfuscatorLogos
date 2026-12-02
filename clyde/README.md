@@ -1,5 +1,3 @@
 # clyde
 
-Clyde V2-V6 static deobfuscator
-
-Deobfuscator tool: `clyde`
+Offset deobfuscator: [clyde](https://github.com/KAME-V1/OffsetAPI/blob/main/api.py)

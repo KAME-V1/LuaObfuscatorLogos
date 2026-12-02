@@ -1,5 +1,3 @@
 # fulcrum
 
-Fulcrum / PolSec static string decoder
-
-Deobfuscator tool: `fulcrum`
+Offset deobfuscator: [fulcrum](https://github.com/KAME-V1/OffsetAPI/blob/main/api.py)

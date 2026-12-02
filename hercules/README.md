@@ -1,5 +1,3 @@
 # hercules
 
-Hercules VM / bytecode decompiler
-
-Deobfuscator tool: `hercules`
+Offset deobfuscator: [hercules](https://github.com/KAME-V1/OffsetAPI/blob/main/api.py)

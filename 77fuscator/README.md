@@ -1,5 +1,3 @@
 # 77fuscator
 
-77fuscator static deobfuscator (.NET) + Lua 5.1 lifter
-
-Deobfuscator tool: `77fuscator`
+Offset deobfuscator: [77fuscator](https://github.com/KAME-V1/OffsetAPI/blob/main/api.py)

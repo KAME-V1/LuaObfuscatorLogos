@@ -1,5 +1,3 @@
 # voltfuscator
 
-Voltfuscator v7.x deobfuscator
-
-Deobfuscator tool: `voltdeob`
+Offset deobfuscator: [voltdeob](https://github.com/KAME-V1/OffsetAPI/blob/main/api.py)

@@ -1,5 +1,3 @@
 # luraph
 
-Luraph v14.x / v15.x deobfuscator
-
-Deobfuscator tool: `luraph`
+Offset deobfuscator: [luraph](https://github.com/KAME-V1/OffsetAPI/blob/main/api.py)

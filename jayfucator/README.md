@@ -1,5 +1,5 @@
-# Jayfuscator
+# Jayfucator
 
-![Jayfuscator logo](logo.png)
+![Jayfucator logo](logo.png)
 
 [jayfucator](https://github.com/KAME-V1/OffsetAPI/blob/main/api.py)
